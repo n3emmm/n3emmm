@@ -1,20 +1,19 @@
 # Naeem Almousa
 
-**Freelance Automation Developer | n8n · Python · REST APIs**
+**Automation & Backend Developer | Python · n8n · REST APIs · SQLite**
 
-I build automation workflows that help small businesses and teams reduce repetitive tasks, connect applications, and streamline operations — from sales follow-ups to order processing and customer support.
+I build tools for small businesses to track stock, process orders and connect the apps they already use. My work ranges from a Python store backend running on Oracle Cloud to n8n workflows that prepare sales follow-ups and catch duplicate orders.
 
 **Available for freelance projects and project-based collaborations.** [Get in touch](https://payhip.com/naeemautomation/contact)
 
-## What I can build for you
-
-- **Order automation** — Connect a store API or webhook to Google Sheets, validate incoming orders, prevent duplicate records, and alert your team when a record needs attention.
-- **Quotation follow-up automation** — Track open quotations in Google Sheets, prepare Gmail follow-up drafts for human review, and optionally notify the owner through WhatsApp once configured and tested.
-- **AI-assisted email support** — Use Gemini to classify Gmail requests and prepare reply drafts for a person to review before sending.
-- **Data cleaning and reporting** — Use Python to clean order exports, remove duplicates, and explain why rows were rejected. Deliver sales summaries through n8n and Telegram.
-- **API integration and workflow debugging** — Connect REST APIs, investigate failed requests, and implement rate-limit handling and retries.
-
 ## Featured projects
+
+| Project | What I built |
+| --- | --- |
+| [Arabic Store Management](https://github.com/n3emmm/arabic-store-management) | **Deployed family business system.** Arabic inventory, order pricing, gross profit and read-only Playwright monitoring on Oracle Cloud. Website order import stays disabled pending inventory and identity checks. |
+| [Store Manager International V2](https://github.com/n3emmm/store-manager-international-v2) | **Commercial software.** A customizable local Python and SQLite app with Arabic and English interfaces, 66 currency options and CSV reporting. Public showcase with private source. |
+
+### Independent portfolio projects
 
 | Project | What it demonstrates |
 | --- | --- |
@@ -25,23 +24,31 @@ I build automation workflows that help small businesses and teams reduce repetit
 | [Order Data Cleaning Report](https://github.com/n3emmm/order-data-cleaning-report) | Python CSV cleaning, duplicate detection, rejected-row diagnostics, and automated reporting. |
 | [Daily Sales Report](https://github.com/n3emmm/daily-sales-report) | Scheduled sales summaries using Google Sheets, n8n, and Telegram. |
 
-## Project highlights
+## Reliability and testing
 
-- **250 synthetic orders** processed across five pages in a local synchronization test.
-- **Zero duplicate rows** in the repeat-sync test; changing one order updated its row and skipped the other 249.
-- **20 offline regression tests** documented for Quotation Follow-up V2, alongside local n8n engine verification.
-- **6 independent portfolio projects** with workflow documentation and setup instructions.
+- [Arabic Store Management](https://github.com/n3emmm/arabic-store-management/blob/main/TESTS.md) passed 96 isolated candidate tests. Separate deployment checks covered reboot recovery, SQLite integrity and a test push to an iPhone.
+- [Store Manager International V2](https://github.com/n3emmm/store-manager-international-v2/blob/main/TESTS.md) passed 33 tests and a direct Chromium walkthrough on Linux. Windows acceptance remains open.
+- [Order Synchronization](https://github.com/n3emmm/automated-order-synchronization-n8n/blob/main/TESTS.md) processed 250 synthetic orders across five pages. A repeat run created zero duplicates. One changed order updated one row and skipped 249.
+- [Quotation Follow-up V2](https://github.com/n3emmm/automated-quotation-follow-up-n8n/blob/main/TESTS.md) documents 20 offline regression tests and local n8n engine verification.
 
-See the [order synchronization test record](https://github.com/n3emmm/automated-order-synchronization-n8n/blob/main/TESTS.md) and [quotation follow-up test record](https://github.com/n3emmm/automated-quotation-follow-up-n8n/blob/main/TESTS.md) for test conditions and limitations.
+The six independent projects use local or simulated examples. Live integrations need configuration and testing in the target environment.
 
-These are independent portfolio projects, not previous paid client engagements. Local and simulated tests demonstrate specific behaviors; they do not establish production readiness for every environment. Live integrations require appropriate credentials, configuration, and testing in the client's environment.
+## What I can build for you
+
+- **Store management** — Track product variants, stock reservations, discounts, delivery charges and gross profit.
+- **Order automation** — Connect a store API or webhook to Google Sheets, validate incoming orders, prevent duplicate records, and alert your team when a record needs attention.
+- **Quotation follow-up automation** — Track open quotations in Google Sheets, prepare Gmail follow-up drafts for human review, and optionally notify the owner through WhatsApp once configured and tested.
+- **AI-assisted email support** — Use Gemini to classify Gmail requests and prepare reply drafts for a person to review before sending.
+- **Data cleaning and reporting** — Use Python to clean order exports, remove duplicates, and explain why rows were rejected. Deliver sales summaries through n8n and Telegram.
+- **API integration and workflow debugging** — Connect REST APIs, investigate failed requests, and implement rate-limit handling and retries.
 
 ## Technical skills
 
-- **Automation:** n8n, workflow design, webhooks, scheduling, error handling
-- **Programming:** Python, JavaScript, CSV and JSON processing
-- **Integrations:** REST APIs, OAuth2, Google Sheets, Gmail API, Telegram Bot API
-- **AI and messaging:** Gemini API, structured AI outputs, human-in-the-loop review, WhatsApp Cloud API workflows
+- **Backend and databases** — Python, SQLite, transactional inventory updates, CSV and JSON, backups and integrity checks
+- **Business process automation** — n8n, JavaScript, webhooks, scheduling, Playwright, retries and error recovery
+- **API integrations** — REST APIs, OAuth2, Google Sheets, Gmail API, Telegram Bot API, WhatsApp Cloud API workflows
+- **Cloud deployment** — Oracle Cloud ARM64, Linux, Gunicorn, Caddy, HTTPS, systemd
+- **AI and messaging** — Gemini API, structured outputs, draft review and Web Push
 
 ## Work with me
 
