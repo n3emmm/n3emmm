@@ -1,59 +1,45 @@
-# Naeem Almousa
+![Naeem Almousa · Software Engineering · Business Automation · API Integrations](portfolio/naeem-almousa.png)
 
-**Automation & Backend Developer | Python · n8n · REST APIs · SQLite**
+I’m a Software Engineering student at Jordan University of Science and Technology. I build tools that help small teams keep stock accurate, follow up on quotes and recover when an order import fails.
 
-I build tools for small businesses to track stock, process orders and connect the apps they already use. My work ranges from a Python store backend running on Oracle Cloud to n8n workflows that prepare sales follow-ups and catch duplicate orders.
+**Available for paid freelance and part-time work** · [Email me](mailto:almousanaeem3@gmail.com) · Jordan, UTC+3
 
-**Available for freelance projects and project-based collaborations.** [Get in touch](https://payhip.com/naeemautomation/contact)
+## [NEXORA](https://github.com/n3emmm/nexora-business-operations-platform) · Business operations and automation
 
-## Featured projects
+**Can you restart a failed import and still trust the sales report?** I built NEXORA so an operator can trace an order from a supplier API to the sales ledger, see exactly where a job stopped and decide when to resume.
 
-| Project | What I built |
-| --- | --- |
-| [Arabic Store Management](https://github.com/n3emmm/arabic-store-management) | **Deployed family business system.** Arabic inventory, order pricing, gross profit and read-only Playwright monitoring on Oracle Cloud. Website order import stays disabled pending inventory and identity checks. |
-| [Store Manager International V2](https://github.com/n3emmm/store-manager-international-v2) | **Commercial software.** A customizable local Python and SQLite app with Arabic and English interfaces, 66 currency options and CSV reporting. Public showcase with private source. |
+[**Trailer · 0:54**](https://github.com/n3emmm/nexora-business-operations-platform/releases/download/v1.1.0-rc.2/trailer.mp4) &nbsp; · &nbsp; [**Technical walkthrough · 4:45**](https://github.com/n3emmm/nexora-business-operations-platform/releases/download/v1.1.0-rc.2/walkthrough.mp4) &nbsp; · &nbsp; [Screenshot gallery](https://github.com/n3emmm/nexora-business-operations-platform/blob/main/docs/Gallery.md)
 
-### Independent portfolio projects
+[![NEXORA dashboard showing sales, gross profit and 511 orders in the selected 30 days](https://github.com/n3emmm/nexora-business-operations-platform/raw/v1.1.0-rc.2/portfolio/live-updated.png)](https://github.com/n3emmm/nexora-business-operations-platform)
 
-| Project | What it demonstrates |
-| --- | --- |
-| [Automated Order Synchronization](https://github.com/n3emmm/automated-order-synchronization-n8n) | Paginated REST API synchronization, duplicate prevention, updates, rate-limit handling, and recovery after interrupted writes. |
-| [Automated Quotation Follow-up V2](https://github.com/n3emmm/automated-quotation-follow-up-n8n) | Due-date tracking, Gmail draft preparation, optional WhatsApp owner alerts, and safeguards against duplicate processing. |
-| [AI Gmail Customer Support Automation](https://github.com/n3emmm/ai-gmail-customer-support-automation) | AI email classification, multilingual draft replies, and human review before sending. |
-| [Store Order Automation](https://github.com/n3emmm/store-order-automation) | Webhook-based order intake, validation, Google Sheets records, and Telegram notifications. |
-| [Order Data Cleaning Report](https://github.com/n3emmm/order-data-cleaning-report) | Python CSV cleaning, duplicate detection, rejected-row diagnostics, and automated reporting. |
-| [Daily Sales Report](https://github.com/n3emmm/daily-sales-report) | Scheduled sales summaries using Google Sheets, n8n, and Telegram. |
+**715 orders → 250 imported → 965 total → 0 duplicates on replay**
 
-## Reliability and testing
+I then made the simulated supplier return three HTTP 503s on page two. NEXORA opened an incident. Because SQLite saved page one and its checkpoint together, I could approve recovery from page two. The incident closed after the final page was verified. The dashboard above shows a 30-day window of the full ledger.
 
-- [Arabic Store Management](https://github.com/n3emmm/arabic-store-management/blob/main/TESTS.md) passed 96 isolated candidate tests. Separate deployment checks covered reboot recovery, SQLite integrity and a test push to an iPhone.
-- [Store Manager International V2](https://github.com/n3emmm/store-manager-international-v2/blob/main/TESTS.md) passed 33 tests and a direct Chromium walkthrough on Linux. Windows acceptance remains open.
-- [Order Synchronization](https://github.com/n3emmm/automated-order-synchronization-n8n/blob/main/TESTS.md) processed 250 synthetic orders across five pages. A repeat run created zero duplicates. One changed order updated one row and skipped 249.
-- [Quotation Follow-up V2](https://github.com/n3emmm/automated-quotation-follow-up-n8n/blob/main/TESTS.md) documents 20 offline regression tests and local n8n engine verification.
+Four real [n8n workflows](https://github.com/n3emmm/nexora-business-operations-platform/tree/main/workflows) handle imports, follow-up drafts, daily reports and recovery. The English and Arabic dashboard connects customer records to financial analytics. This is a local Docker demo with synthetic data. [Regression CI](https://github.com/n3emmm/nexora-business-operations-platform/actions/runs/50512908788) passed 12 backend tests and four Playwright scenarios. Live n8n checks are documented separately.
 
-The six independent projects use local or simulated examples. Live integrations need configuration and testing in the target environment.
+[Source](https://github.com/n3emmm/nexora-business-operations-platform) · [Architecture](https://github.com/n3emmm/nexora-business-operations-platform/blob/main/ARCHITECTURE.md) · [Test evidence](https://github.com/n3emmm/nexora-business-operations-platform/blob/main/TEST_REPORT.md) · [Limitations](https://github.com/n3emmm/nexora-business-operations-platform/blob/main/KNOWN_LIMITATIONS.md) · [Release](https://github.com/n3emmm/nexora-business-operations-platform/releases/tag/v1.1.0-rc.2)
 
-## What I can build for you
+## Selected projects
 
-- **Store management** — Track product variants, stock reservations, discounts, delivery charges and gross profit.
-- **Order automation** — Connect a store API or webhook to Google Sheets, validate incoming orders, prevent duplicate records, and alert your team when a record needs attention.
-- **Quotation follow-up automation** — Track open quotations in Google Sheets, prepare Gmail follow-up drafts for human review, and optionally notify the owner through WhatsApp once configured and tested.
-- **AI-assisted email support** — Use Gemini to classify Gmail requests and prepare reply drafts for a person to review before sending.
-- **Data cleaning and reporting** — Use Python to clean order exports, remove duplicates, and explain why rows were rejected. Deliver sales summaries through n8n and Telegram.
-- **API integration and workflow debugging** — Connect REST APIs, investigate failed requests, and implement rate-limit handling and retries.
+| Operations & data | Business applications |
+| :--- | :--- |
+| [![Arabic dashboard with synthetic sales figures](portfolio/operations.png)](https://github.com/n3emmm/arabic-store-management) | [![English inventory with sample products and available stock](portfolio/inventory.png)](https://github.com/n3emmm/store-manager-international-v2) |
+| **[Arabic Store Management](https://github.com/n3emmm/arabic-store-management)** · A store owner can check stock and record a negotiated price on mobile. Python and SQLite run on Oracle Cloud. Website order monitoring is read-only. | **[Store Manager International V2](https://github.com/n3emmm/store-manager-international-v2)** · One store can track stock, orders and profit in Arabic or English on a single computer. Public demo and tests, private commercial source. |
+| [![Order workflow with page fetching and retry paths](portfolio/orders.png)](https://github.com/n3emmm/automated-order-synchronization-n8n) | [![Quotation workflow with draft search and checkpoints](portfolio/quotes.png)](https://github.com/n3emmm/automated-quotation-follow-up-n8n) |
+| **[Order synchronization](https://github.com/n3emmm/automated-order-synchronization-n8n)** · Keep a sheet in sync when an API retries a page. The local n8n fixture tests changed rows, rate limits and interrupted writes. | **[Quotation follow-up](https://github.com/n3emmm/automated-quotation-follow-up-n8n)** · Track due quotes in Sheets and check for an existing Gmail draft before creating another. The sales team reviews each draft. |
+| [![Reporting workflow with a separate rejection alert](portfolio/data.png)](https://github.com/n3emmm/order-data-cleaning-report) | [![Gmail support workflow with a human review branch](portfolio/support.png)](https://github.com/n3emmm/ai-gmail-customer-support-automation) |
+| **[Order data cleaning](https://github.com/n3emmm/order-data-cleaning-report)** · A Python script normalizes CSV exports and explains rejected rows. An optional n8n webhook routes summaries to Sheets and Telegram. | **[Gmail support triage](https://github.com/n3emmm/ai-gmail-customer-support-automation)** · Gemini classifies incoming requests. The n8n workflow prepares drafts for review and leaves ambiguous messages for a person. |
 
-## Technical skills
+## How I build
 
-- **Backend and databases** — Python, SQLite, transactional inventory updates, CSV and JSON, backups and integrity checks
-- **Business process automation** — n8n, JavaScript, webhooks, scheduling, Playwright, retries and error recovery
-- **API integrations** — REST APIs, OAuth2, Google Sheets, Gmail API, Telegram Bot API, WhatsApp Cloud API workflows
-- **Cloud deployment** — Oracle Cloud ARM64, Linux, Gunicorn, Caddy, HTTPS, systemd
-- **AI and messaging** — Gemini API, structured outputs, draft review and Web Push
+- **Applications and data** · Python, JavaScript, Node.js and SQLite. [NEXORA’s schema](https://github.com/n3emmm/nexora-business-operations-platform/blob/main/DATABASE_SCHEMA.md) keeps order lines and their original costs together.
+- **Integrations** · REST APIs, webhooks and n8n. [Order intake](https://github.com/n3emmm/store-order-automation) validates incoming records. [Daily reporting](https://github.com/n3emmm/daily-sales-report) joins orders to prices.
+- **Deployment** · Docker Compose for local evaluation. [Linux deployment](https://github.com/n3emmm/arabic-store-management/blob/main/ARCHITECTURE.md) with Gunicorn, Caddy and systemd.
+- **Reliability** · I test retries, interrupted writes and [backup restoration](https://github.com/n3emmm/nexora-business-operations-platform/blob/main/BACKUP_RECOVERY.md). A successful workflow run only tells part of the story. I check what changed in the ledger.
+
+I’m currently studying how databases handle concurrent writes and how to design recovery tests for failures between services.
 
 ## Work with me
 
-Tell me which tools you use, what starts the task, and what a successful result should look like. A sample input with private details removed is a good place to start.
-
-I am open to small, well-scoped freelance assignments and project-based collaborations.
-
-**[Get in touch](https://payhip.com/naeemautomation/contact)**
+[Email me](mailto:almousanaeem3@gmail.com) with the tools you use, the step that takes the most time and what you want to happen instead.
