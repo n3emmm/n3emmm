@@ -4,6 +4,16 @@ I’m a Software Engineering student at Jordan University of Science and Technol
 
 **Available for paid freelance and part-time work** · [Email me](mailto:almousanaeem3@gmail.com) · Jordan, UTC+3
 
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="30" height="30" alt="Python"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="30" height="30" alt="JavaScript"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" width="30" height="30" alt="Node.js"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/sqlite/sqlite-original.svg" width="30" height="30" alt="SQLite"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" width="30" height="30" alt="Docker"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linux/linux-original.svg" width="30" height="30" alt="Linux"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" width="30" height="30" alt="Git">
+
+### Selected engineering results
+
+| Project | Environment | What I verified |
+| :--- | :--- | :--- |
+| [Arabic Store Management](https://github.com/n3emmm/arabic-store-management#deployment-status-on-14-december-2026) | Family store deployment | The website monitor reads orders. Automatic imports and stock reservations were disabled at the last documented check. |
+| [NEXORA](https://github.com/n3emmm/nexora-business-operations-platform/blob/main/TEST_REPORT.md) | Local Docker demo | After a simulated outage, the import resumed on page 2. Replaying all 250 orders added **0 duplicates**. |
+| [Order sync](https://github.com/n3emmm/automated-order-synchronization-n8n) | Local n8n with mock APIs | After one order changed across 5 pages, the workflow updated **1 row** and skipped **249**. |
+
 ## [NEXORA](https://github.com/n3emmm/nexora-business-operations-platform) · Business operations and automation
 
 **Can you restart a failed import and still trust the sales report?** I built NEXORA so an operator can trace an order from a supplier API to the sales ledger, see exactly where a job stopped and decide when to resume.
@@ -12,22 +22,22 @@ I’m a Software Engineering student at Jordan University of Science and Technol
 
 [![NEXORA dashboard showing sales, gross profit and 511 orders in the selected 30 days](https://github.com/n3emmm/nexora-business-operations-platform/raw/v1.1.0-rc.2/portfolio/live-updated.png)](https://github.com/n3emmm/nexora-business-operations-platform)
 
-**715 orders → 250 imported → 965 total → 0 duplicates on replay**
+**Local demo · 715 synthetic orders + 250 imported = 965 in the ledger**
 
-I then made the simulated supplier return three HTTP 503s on page two. NEXORA opened an incident. Because SQLite saved page one and its checkpoint together, I could approve recovery from page two. The incident closed after the final page was verified. The dashboard above shows a 30-day window of the full ledger.
+I made the simulated supplier return three HTTP 503s on page two. NEXORA opened an incident. Because SQLite saved page one and its checkpoint together, I could approve recovery from page two. The incident closed after the final page was verified. The dashboard above shows a 30-day window of the full ledger.
 
 Four real [n8n workflows](https://github.com/n3emmm/nexora-business-operations-platform/tree/main/workflows) handle imports, follow-up drafts, daily reports and recovery. The English and Arabic dashboard connects customer records to financial analytics. This is a local Docker demo with synthetic data. [Regression CI](https://github.com/n3emmm/nexora-business-operations-platform/actions/runs/50512908788) passed 12 backend tests and four Playwright scenarios. Live n8n checks are documented separately.
 
 [Source](https://github.com/n3emmm/nexora-business-operations-platform) · [Architecture](https://github.com/n3emmm/nexora-business-operations-platform/blob/main/ARCHITECTURE.md) · [Test evidence](https://github.com/n3emmm/nexora-business-operations-platform/blob/main/TEST_REPORT.md) · [Limitations](https://github.com/n3emmm/nexora-business-operations-platform/blob/main/KNOWN_LIMITATIONS.md) · [Release](https://github.com/n3emmm/nexora-business-operations-platform/releases/tag/v1.1.0-rc.2)
 
-## Selected projects
+## Project gallery
 
 | Operations & data | Business applications |
 | :--- | :--- |
 | [![Arabic dashboard with synthetic sales figures](portfolio/operations.png)](https://github.com/n3emmm/arabic-store-management) | [![English inventory with sample products and available stock](portfolio/inventory.png)](https://github.com/n3emmm/store-manager-international-v2) |
-| **[Arabic Store Management](https://github.com/n3emmm/arabic-store-management)** · A store owner can check stock and record a negotiated price on mobile. Python and SQLite run on Oracle Cloud. Website order monitoring is read-only. | **[Store Manager International V2](https://github.com/n3emmm/store-manager-international-v2)** · One store can track stock, orders and profit in Arabic or English on a single computer. Public demo and tests, private commercial source. |
+| **[Arabic Store Management](https://github.com/n3emmm/arabic-store-management)** · The screenshot uses sample data. A store owner can check stock and record a negotiated price on mobile. Python and SQLite run on Oracle Cloud. Website order monitoring is read-only. | **[Store Manager International V2](https://github.com/n3emmm/store-manager-international-v2)** · One store can track stock, orders and profit in Arabic or English on a single computer. Public demo and tests, private commercial source. |
 | [![Order workflow with page fetching and retry paths](portfolio/orders.png)](https://github.com/n3emmm/automated-order-synchronization-n8n) | [![Quotation workflow with draft search and checkpoints](portfolio/quotes.png)](https://github.com/n3emmm/automated-quotation-follow-up-n8n) |
-| **[Order synchronization](https://github.com/n3emmm/automated-order-synchronization-n8n)** · Keep a sheet in sync when an API retries a page. The local n8n fixture tests changed rows, rate limits and interrupted writes. | **[Quotation follow-up](https://github.com/n3emmm/automated-quotation-follow-up-n8n)** · Track due quotes in Sheets and check for an existing Gmail draft before creating another. The sales team reviews each draft. |
+| **[Order synchronization](https://github.com/n3emmm/automated-order-synchronization-n8n)** · Keep a sheet in sync when an API retries a page. The local n8n fixture covers HTTP 429 retries and recovery after interrupted writes. | **[Quotation follow-up](https://github.com/n3emmm/automated-quotation-follow-up-n8n)** · Track due quotes in Sheets and check for an existing Gmail draft before creating another. The sales team reviews each draft. |
 | [![Reporting workflow with a separate rejection alert](portfolio/data.png)](https://github.com/n3emmm/order-data-cleaning-report) | [![Gmail support workflow with a human review branch](portfolio/support.png)](https://github.com/n3emmm/ai-gmail-customer-support-automation) |
 | **[Order data cleaning](https://github.com/n3emmm/order-data-cleaning-report)** · A Python script normalizes CSV exports and explains rejected rows. An optional n8n webhook routes summaries to Sheets and Telegram. | **[Gmail support triage](https://github.com/n3emmm/ai-gmail-customer-support-automation)** · Gemini classifies incoming requests. The n8n workflow prepares drafts for review and leaves ambiguous messages for a person. |
 
@@ -42,4 +52,4 @@ I’m currently studying how databases handle concurrent writes and how to desig
 
 ## Work with me
 
-[Email me](mailto:almousanaeem3@gmail.com) with the tools you use, the step that takes the most time and what you want to happen instead.
+[Email me](mailto:almousanaeem3@gmail.com) with the tools you use, the step that takes the most time and what you want to happen instead. Please leave out credentials and customer data.
