@@ -2,7 +2,7 @@
 
 I’m a Software Engineering student at Jordan University of Science and Technology. I build tools that help small teams keep stock accurate, follow up on quotes and recover when an order import fails.
 
-**Available for paid freelance and part-time work** · [Email me](mailto:almousanaeem3@gmail.com) · Jordan, UTC+3
+**Available for paid freelance and part-time work** · [Hire me](#hire-me) · Jordan, UTC+3
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="30" height="30" alt="Python"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="30" height="30" alt="JavaScript"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" width="30" height="30" alt="Node.js"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/sqlite/sqlite-original.svg" width="30" height="30" alt="SQLite"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" width="30" height="30" alt="Docker"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linux/linux-original.svg" width="30" height="30" alt="Linux"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" width="30" height="30" alt="Git">
 
@@ -50,6 +50,10 @@ Four real [n8n workflows](https://github.com/n3emmm/nexora-business-operations-p
 
 I’m currently studying how databases handle concurrent writes and how to design recovery tests for failures between services.
 
-## Work with me
+## Hire Me
+
+[![Fiverr](https://img.shields.io/badge/Fiverr-087E53?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/naeem_almousa) [![خمسات](https://img.shields.io/badge/5-%D8%AE%D9%85%D8%B3%D8%A7%D8%AA-B45309?style=for-the-badge)](https://khamsat.com/user/naim_almousa) [![مستقل](https://img.shields.io/badge/M-%D9%85%D8%B3%D8%AA%D9%82%D9%84-12699E?style=for-the-badge)](https://mostaql.com/u/Naeem_almousa) [![BotPool](https://img.shields.io/badge/B-BotPool-5943B5?style=for-the-badge)](https://botpool.ai/naim-almousa)
+
+[![LinkedIn](https://img.shields.io/badge/in-LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/naim-almousa-265125426/) [![Email](https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white)](mailto:almousanaeem3@gmail.com)
 
 [Email me](mailto:almousanaeem3@gmail.com) with the tools you use, the step that takes the most time and what you want to happen instead. Please leave out credentials and customer data.
