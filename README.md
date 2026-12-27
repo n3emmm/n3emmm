@@ -1,34 +1,36 @@
-![Naeem Almousa · Software Engineering · Business Automation · API Integrations](portfolio/naeem-almousa.png)
+![Naim Almousa — Python and n8n automation](portfolio/naim-almousa.svg)
 
-I’m a Software Engineering student at Jordan University of Science and Technology. I build tools that help small teams keep stock accurate, follow up on quotes and recover when an order import fails.
+Python & n8n Automation Developer | API integrations, order sync and inventory tools. Software Engineering student open to freelance and part-time work.
 
-**Available for paid freelance and part-time work** · Jordan, UTC+3
+Jordan University of Science and Technology · Jordan, UTC+3
 
-## Hire Me
+## Hire me
 
-[![Fiverr](https://img.shields.io/badge/Fiverr-087E53?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/naeem_almousa) [![خمسات](https://img.shields.io/badge/5-%D8%AE%D9%85%D8%B3%D8%A7%D8%AA-B45309?style=for-the-badge)](https://khamsat.com/user/naim_almousa) [![مستقل](https://img.shields.io/badge/M-%D9%85%D8%B3%D8%AA%D9%82%D9%84-12699E?style=for-the-badge)](https://mostaql.com/u/Naeem_almousa)
+[![Email](https://img.shields.io/badge/Email-334155?style=for-the-badge)](mailto:almousanaeem3@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/naim-almousa-265125426/) [![Fiverr](https://img.shields.io/badge/Fiverr-087E53?style=for-the-badge)](https://www.fiverr.com/naeem_almousa)
 
-[![BotPool](https://img.shields.io/badge/B-BotPool-5943B5?style=for-the-badge)](https://botpool.ai/naim-almousa) [![LinkedIn](https://img.shields.io/badge/in-LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/naim-almousa-265125426/) [![Email](https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white)](mailto:almousanaeem3@gmail.com)
+[![KHAMSAT](https://img.shields.io/badge/KHAMSAT-A34A08?style=for-the-badge)](https://khamsat.com/user/naim_almousa) [![MOSTAQL](https://img.shields.io/badge/MOSTAQL-12699E?style=for-the-badge)](https://mostaql.com/u/Naeem_almousa) [![BotPool](https://img.shields.io/badge/BotPool-5943B5?style=for-the-badge)](https://botpool.ai/naim-almousa)
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="30" height="30" alt="Python"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="30" height="30" alt="JavaScript"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" width="30" height="30" alt="Node.js"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/sqlite/sqlite-original.svg" width="30" height="30" alt="SQLite"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" width="30" height="30" alt="Docker"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linux/linux-original.svg" width="30" height="30" alt="Linux"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" width="30" height="30" alt="Git">
+<img src="https://cdn.simpleicons.org/n8n/EA4B71" width="30" height="30" alt="n8n"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="30" height="30" alt="Python"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="30" height="30" alt="JavaScript"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" width="30" height="30" alt="Node.js"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/sqlite/sqlite-original.svg" width="30" height="30" alt="SQLite"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" width="30" height="30" alt="Docker"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linux/linux-original.svg" width="30" height="30" alt="Linux"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" width="30" height="30" alt="Git">
 
 ### Selected engineering results
 
-| Project | Environment | What I verified |
-| :--- | :--- | :--- |
-| [Arabic Store Management](https://github.com/n3emmm/arabic-store-management#deployment-status-on-14-december-2026) | Family store deployment | The website monitor reads orders. Automatic imports and stock reservations were disabled at the last documented check. |
-| [NEXORA](https://github.com/n3emmm/nexora-business-operations-platform/blob/main/TEST_REPORT.md) | Local Docker demo | After a simulated outage, the import resumed on page 2. Replaying all 250 orders added **0 duplicates**. |
-| [Order sync](https://github.com/n3emmm/automated-order-synchronization-n8n) | Local n8n with mock APIs | After one order changed across 5 pages, the workflow updated **1 row** and skipped **249**. |
+| Project | Local result or documented status |
+| --- | --- |
+| [NEXORA](https://github.com/n3emmm/nexora-business-operations-platform/blob/main/TEST_REPORT.md) | Replaying the same 250 orders added no duplicates. Recovery resumed at page two in the recorded demo. |
+| [Order sync](https://github.com/n3emmm/automated-order-synchronization-n8n) | The mock sheet added 250 orders across five pages. Replay skipped all 250 with no writes. |
+| [Arabic Store Management](https://github.com/n3emmm/arabic-store-management#deployment-status-on-14-december-2026) | At the December 2026 check, the monitor read orders. Automatic imports and reservations were off. |
 
 ## [NEXORA](https://github.com/n3emmm/nexora-business-operations-platform) · Business operations and automation
 
 **Can you restart a failed import and still trust the sales report?** I built NEXORA so an operator can trace an order from a supplier API to the sales ledger, see exactly where a job stopped and decide when to resume.
 
+> **Recording versions** · Both videos show n8n **2.20.0**. Release candidate **1.1.0-rc.2** targets n8n **2.50.16**. The videos illustrate the workflow. See the [test report](https://github.com/n3emmm/nexora-business-operations-platform/blob/main/TEST_REPORT.md) for version-specific evidence.
+
 [**Trailer · 0:54**](https://github.com/n3emmm/nexora-business-operations-platform/releases/download/v1.1.0-rc.2/trailer.mp4) &nbsp; · &nbsp; [**Technical walkthrough · 4:45**](https://github.com/n3emmm/nexora-business-operations-platform/releases/download/v1.1.0-rc.2/walkthrough.mp4) &nbsp; · &nbsp; [Screenshot gallery](https://github.com/n3emmm/nexora-business-operations-platform/blob/main/docs/Gallery.md)
 
 [![NEXORA dashboard showing sales, gross profit and 511 orders in the selected 30 days](https://github.com/n3emmm/nexora-business-operations-platform/raw/v1.1.0-rc.2/portfolio/live-updated.png)](https://github.com/n3emmm/nexora-business-operations-platform)
 
-**Local demo · 715 synthetic orders + 250 imported = 965 in the ledger**
+**Recorded local demo · 715 synthetic orders + 250 imported = 965 in the ledger**
 
 I made the simulated supplier return three HTTP 503s on page two. NEXORA opened an incident. Because SQLite saved page one and its checkpoint together, I could approve recovery from page two. The incident closed after the final page was verified. The dashboard above shows a 30-day window of the full ledger.
 

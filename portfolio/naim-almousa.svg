@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title">
+<title id="title">Naim Almousa • Python and n8n automation</title>
+<rect width="1200" height="260" rx="22" fill="#0c1327"/>
+<g font-family="Inter, DejaVu Sans, sans-serif">
+<text x="62" y="126" fill="#ffffff" font-size="76" font-weight="700">Naim Almousa</text>
+<text x="66" y="187" fill="#9debdc" font-size="31">Python · n8n · API integrations</text>
+</g>
+<g stroke="#9287ff" stroke-width="5" fill="none"><path d="M760 130H1100M804 64H851Q870 64 870 84V110Q870 130 892 130M980 130Q1000 130 1000 150V176Q1000 196 1020 196H1100"/>
+<rect x="903" y="98" width="64" height="64" rx="14" transform="rotate(45 935 130)" fill="#7163ea"/>
+<circle cx="935" cy="130" r="10" fill="white" stroke="none"/></g>
+<g fill="#60dfc8"><circle cx="760" cy="130" r="10"/><circle cx="804" cy="64" r="10"/><circle cx="1100" cy="130" r="10"/><circle cx="1100" cy="196" r="10"/></g></svg>
