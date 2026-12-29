@@ -6,7 +6,7 @@ Jordan University of Science and Technology · Jordan, UTC+3
 
 ## Hire me
 
-[![Email](https://img.shields.io/badge/Email-334155?style=for-the-badge)](mailto:almousanaeem3@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/naim-almousa-265125426/) [![Fiverr](https://img.shields.io/badge/Fiverr-087E53?style=for-the-badge)](https://www.fiverr.com/naeem_almousa)
+[![SDK](https://img.shields.io/badge/SDK-2455D6?style=for-the-badge)](https://sdk.enterprises/en/profiles/naim-a) [![Email](https://img.shields.io/badge/Email-334155?style=for-the-badge)](mailto:almousanaeem3@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/naim-almousa-265125426/) [![Fiverr](https://img.shields.io/badge/Fiverr-087E53?style=for-the-badge)](https://www.fiverr.com/naeem_almousa)
 
 [![KHAMSAT](https://img.shields.io/badge/KHAMSAT-A34A08?style=for-the-badge)](https://khamsat.com/user/naim_almousa) [![MOSTAQL](https://img.shields.io/badge/MOSTAQL-12699E?style=for-the-badge)](https://mostaql.com/u/Naeem_almousa) [![BotPool](https://img.shields.io/badge/BotPool-5943B5?style=for-the-badge)](https://botpool.ai/naim-almousa)
 
